@@ -10,8 +10,6 @@ manifest:
       url-base: https://github.com/te9no
     - name: kot149
       url-base: https://github.com/kot149
-    - name: mctechnology17
-      url-base: https://github.com/mctechnology17
     - name: petejohanson
       url-base: https://github.com/petejohanson
     - name: cormoran
@@ -67,7 +65,8 @@ manifest:
 
     - name: prospector-zmk-module
       remote: t-ogura
-      revision: v2.0.0
+      # v2.2.3
+      revision: 72a71aeea816eb0f86ffc5b108b267076ce5f0af
       path: modules/prospector-scanner-zmk-module
 
   self:
